@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+dist/
+gis/raw/
+__pycache__/
+*.log
+evidence/phase03/*.tar

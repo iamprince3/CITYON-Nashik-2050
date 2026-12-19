@@ -1,0 +1,12 @@
+# Nashik geographical research
+
+The attachment contained the written brief only. The [NMC revised draft plan and village sheets](https://nmc.gov.in/home/getfrontpage/65/65/M) are planning references. Their draft designation precludes inferring sanctioned land uses. No sanctioned GIS parcel layer or authorized municipal vector was established. The [MPCB Nashik study, p. 14](https://mpcb.gov.in/sites/default/files/Establishment%20of%20MPCB/Seniority%20list/2014/Nashik_Final_EI_%26_SA_Report_July_2024.pdf#page=14) reports 267.48 km² and shows the city study boundary.
+
+The regional OSM extract has district and subdistrict relations. Neither defines NMC. [Princeton’s 2011 ward archive](https://geodiscovery.uwm.edu/catalog/princeton-x059cb75j) has restricted access. The [ten-city ArcGIS layer](https://services.arcgis.com/hBEMHCkbQdfV906F/ArcGIS/rest/services/India_10_Cities_City_boundary/FeatureServer/0) omits Nashik. The operational polygon links the main developed corridors and excludes most peripheral land. Its vertices are editorial choices. Replacement requires a dated NMC polygon with reuse terms, reprocessing and area and edge comparisons.
+
+## Candidate data
+
+* [Copernicus DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) offers global 30 and 90 m surface products under Copernicus DEM terms. Roofs and trees influence the surface.
+* [USGS SRTM](https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1) covers Nashik within its near-global radar swath. One arc-second spacing is about 30 m. The project uses the open Mapzen mosaic described in the register.
+* [Google Open Buildings polygons](https://sites.research.google/open-buildings/) cover India under CC BY 4.0 or ODbL. Confidence filtering, image dates and conflict resolution against mapped outlines are needed before use. [Temporal rasters](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_Research_open-buildings-temporal_v1) have different semantics and cannot substitute for a cadastral inventory. Neither source was merged.
+* [District public photo gallery](https://nashik.gov.in/en/photo-gallery/) provides Ramkund and Panchvati reference collections for the riverfront design. No photos were packaged or used as textures. The scene does not reproduce a particular shrine or façade.
