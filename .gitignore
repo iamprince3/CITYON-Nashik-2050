@@ -5,3 +5,5 @@ gis/raw/
 __pycache__/
 *.log
 evidence/phase03/*.tar
+
+.release-audit/

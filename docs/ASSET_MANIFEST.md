@@ -1,6 +1,6 @@
 # CITYON — NASHIK 2050 | Asset manifest
 
-Private local project by Prince Kumar. Inventory checked on 16 December 2026. The redistribution entries describe upstream permissions. Prince Kumar has authorized no public release of CITYON. No public license has been assigned to the project’s original assets or software.
+Private local project by Prince Kumar. Inventory checked on 16 December 2026. The redistribution entries describe upstream permissions. The 16 December inventory preceded owner-authorized public showcase preparation on 22 December. No public license has been assigned to the project’s original assets or software.
 
 ## Local texture and light sources
 
@@ -18,7 +18,7 @@ All nine files live in [frontend/public/art](../frontend/public/art). Each textu
 
 ## Original mesh library
 
-[art.mjs](../frontend/art.mjs) is the editable source for [city.glb](../frontend/public/art/city.glb). All entries below are original CITYON project designs, private with no public redistribution grant. They use material colours and shared environment lighting with no embedded images. The compiler writes metric geometry, indexed faces, UV coordinates and material groups. It removes degenerate triangles, checks finite attributes and generates near and distant vehicle variants. The binary contains 118 meshes and 167,332 triangles across all alternatives, including parts used multiple times at runtime.
+[art.mjs](../frontend/art.mjs) is the editable source for [city.glb](../frontend/public/art/city.glb). All entries below are original CITYON project designs with no general reuse license. They use material colours and shared environment lighting with no embedded images. The compiler writes metric geometry, indexed faces, UV coordinates and material groups. It removes degenerate triangles, checks finite attributes and generates near and distant vehicle variants. The binary contains 118 meshes and 167,332 triangles across all alternatives, including parts used multiple times at runtime.
 
 | GLB group | Near triangles | Far triangles | Construction and intended use |
 |---|---:|---:|---|
@@ -39,7 +39,7 @@ Each vehicle points along local +X with +Y up. Exported dimensions, half-wheelba
 
 ## Generated environment and sound
 
-The following source files in [frontend/src](../frontend/src) are original private CITYON project work. No public redistribution grant applies to that work. The linked geographic and material inputs keep their own terms. Counts describe components before instancing. The visible totals depend on the camera, district, year and quality settings.
+The following source files in [frontend/src](../frontend/src) are original CITYON project work. No public redistribution grant applies to that work. The linked geographic and material inputs keep their own terms. Counts describe components before instancing. The visible totals depend on the camera, district, year and quality settings.
 
 | Asset and source | Complexity and textures | How it is used |
 |---|---|---|
@@ -57,7 +57,7 @@ The following source files in [frontend/src](../frontend/src) are original priva
 - **Elevation.** [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) from N19E073 and N20E073, resampled into a 471 × 326 display grid. GMTED2010 and SRTM data courtesy of the U.S. Geological Survey. These inputs are public domain. Retain [Mapzen and upstream source credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) and check the provider terms for any redistribution of the composite. Exact per-pixel provenance varies. See the [GIS register](GIS_DATA_REGISTER.md).
 - **Design and landscape data.** [proposals.json](../frontend/public/proposals.json) combines conceptual site envelopes with eight OSM-derived routes. [land.json](../frontend/public/art/land.json) includes 15,251 planting candidates and 2,228 path samples at 13 anchors, derived by [landscape.py](../art/landscape.py). Retain ODbL obligations on derived vector data. The study polygon is provisional. The original private design proposals have no public license.
 - **Runtime and tools.** [Three.js](https://github.com/mrdoob/three.js/blob/dev/LICENSE), © 2010–2026 three.js authors, MIT. Redistribution requires its copyright and permission notice. Loaders, exporters, geometry helpers and rendering use the installed distribution. Preserve its bundled third-party notices. [Frontend dependencies](../frontend/package-lock.json), [PBF tooling](../gis/package-lock.json) and [Python tooling](../gis/requirements.txt) retain their individual licenses.
-- **Local evidence.** [Screenshots and recordings](../evidence) use the same geodata and project assets. Preserve source credits with captures. Publication of the private captures is unauthorized.
+- **Local evidence.** [Screenshots and recordings](../evidence) use the same geodata and project assets. Preserve source credits with captures. The owner authorized selected showcase captures on 22 December, subject to audit.
 
 ## Rebuild and inspect
 
@@ -72,3 +72,4 @@ Get-FileHash -Algorithm SHA256 frontend/public/art/city.glb
 The inspected binary is 4,858,076 bytes with SHA-256 `fa71b80060707246c6f02015d671dacb48fc66e7f3bc00db1220098ba153ba8b`. To regenerate planting and walk samples from the existing city and proposals, run `.venv\Scripts\python.exe art\landscape.py`. Neither regeneration step requires Blender, external asset retrieval or a public service.
 
 After regeneration, open the local application, visit College Road and inspect the parked car from both ends, the side and a three-quarter view. Check steering and wheel contact in motion, foliage in backlight, the entrance and street shadows at different times of day. Verify the water reflection near Ramkund and compare distant silhouettes with the near models.
+
